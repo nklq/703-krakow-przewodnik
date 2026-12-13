@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zasady i Kary – Na co uważać | IRONMAN 70.3 Kraków</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
+
+    <!-- GÓRNA NAWIGACJA -->
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg navbar-dark container" aria-label="Nawigacja główna">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="img/logo-ironman.png" alt="Logo IRONMAN 70.3 Kraków Poland" class="brand-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Przełącz menu nawigacji">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                <ul class="navbar-nav gap-lg-3 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Strona Główna</a></li>
+                    <li class="nav-item"><a class="nav-link" href="przewodnik.html">Przewodnik Krok po Kroku</a></li>
+                    <li class="nav-item"><a class="nav-link" href="spakowac.html">Co Spakować</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="zasady.html">Zasady i Kary</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container py-4">
+        <h1 class="section-title mb-4">Na co warto uważać</h1>
+
+        <div class="rules-layout">
+
+            <!-- ZASADY DLA POSZCZEGÓLNYCH ETAPÓW -->
+            <div class="rules-main-col">
+
+                <article class="rule-card">
+                    <h2>Pływanie</h2>
+                    <ul class="step-list">
+                        <li><strong>Czepek organizatora:</strong> Musisz płynąć w oficjalnym czepku otrzymanym w pakiecie startowym (własny czepek można założyć jedynie pod spód).</li>
+                        <li><strong>Zakaz wspomagania:</strong> Zabronione jest używanie łapek pływackich, płetw, skarpet neoprenowych (chyba że temperatura wody spadnie poniżej 16°C) oraz słuchawek podwodnych.</li>
+                        <li><strong>Boje nawigacyjne:</strong> Wszystkie boje kierunkowe należy omijać wyznaczonym ramieniem – ścięcie trasy skutkuje dyskwalifikacją.</li>
+                    </ul>
+                </article>
+
+                <article class="rule-card">
+                    <h2>Rower</h2>
+                    <ul class="step-list">
+                        <li><strong>Strefa draftingu (12 metrów):</strong> Jazda w tunelu aerodynamicznym za innym kolarzem jest zabroniona. Po wejściu w strefę 12 m masz maksymalnie 25 sekund na zakończenie manewru wyprzedzania.</li>
+                        <li><strong>Zapięty kask:</strong> Pasek kasku musi być zapięty przez cały czas, gdy masz kontakt z rowerem (od zdjęcia ze stojaka w T1 do odstawienia w T2).</li>
+                        <li><strong>Zakaz śmiecenia:</strong> Wyrzucenie bidonu lub papierka po żelu poza wyznaczoną strefą przy punktach odżywczych oznacza 2-minutową karę.</li>
+                    </ul>
+                </article>
+
+                <article class="rule-card">
+                    <h2>Bieg i Strefa Mety</h2>
+                    <ul class="step-list">
+                        <li><strong>Całkowity zakaz elektroniki:</strong> Zabronione jest bieganie w jakichkolwiek słuchawkach (również z przewodnictwem kostnym) oraz używanie telefonów lub kamerek do nagrywania na trasie i mecie.</li>
+                        <li><strong>Samodzielny finisz:</strong> Na metę na Rynku Głównym nie wolno wbiegać z dziećmi, rodziną ani zwierzętami.</li>
+                    </ul>
+                </article>
+
+            </div>
+
+            <!-- PANEL BOCZNY KARY (ZÓŁTA, NIEBIESKA, CZERWONA KARTKA) -->
+            <aside class="penalties-sidebar" aria-labelledby="penalties-heading">
+                <h2 id="penalties-heading" class="mb-4">Kary</h2>
+
+                <!-- ŻÓŁTA KARTKA -->
+                <div class="penalty-item penalty-yellow">
+                    <div class="penalty-title">
+                        <span class="card-flag flag-yellow" aria-hidden="true"></span>
+                        <h3>Żółta kartka</h3>
+                    </div>
+                    <p>Kara czasowa <strong>30 sekund</strong> (odbywana w namiocie kar lub w strefie zmian).</p>
+                    <p class="small text-muted-custom mb-0">Przyznawana m.in. za blokowanie przejazdu, bałagan w strefie zmian lub niezapięty kask przy prowadzeniu roweru.</p>
+                </div>
+
+                <!-- NIEBIESKA KARTKA -->
+                <div class="penalty-item penalty-blue">
+                    <div class="penalty-title">
+                        <span class="card-flag flag-blue" aria-hidden="true"></span>
+                        <h3>Niebieska kartka</h3>
+                    </div>
+                    <p>Kara czasowa <strong>2 minuty</strong> w namiocie kar (Penalty Box) na trasie kolarskiej.</p>
+                    <p class="small text-muted-custom mb-0">Przyznawana głównie za drafting (jazdę na kole) oraz śmiecenie poza wyznaczoną strefą.</p>
+                </div>
+
+                <!-- CZERWONA KARTKA -->
+                <div class="penalty-item penalty-red">
+                    <div class="penalty-title">
+                        <span class="card-flag flag-red" aria-hidden="true"></span>
+                        <h3>Czerwona kartka</h3>
+                    </div>
+                    <p><strong>Natychmiastowa dyskwalifikacja (DSQ)</strong> – otrzymuje się ją także za zebranie <strong>3 niebieskich kartek</strong>.</p>
+                    <p class="small text-muted-custom mb-0">Grozi m.in. za używanie słuchawek, robienie zdjęć/nagrywanie telefonem na trasie lub niesportowe zachowanie.</p>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="site-footer mt-5">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+            <p class="mb-0">Niezbędnik Zawodnika – IRONMAN 70.3 Kraków</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

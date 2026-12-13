@@ -1,12 +1,9 @@
-/* ==========================================================================
-   1. ZMIENNE KOLORÓW (Dopasowane do logo IRONMAN 70.3 Kraków)
-   ========================================================================== */
 :root {
-    --bg-main: #021020;         /* Głęboki ciemny granat (tło strony) */
-    --bg-header: #162433;       /* Jaśniejszy stalowy granat (pasek nawigacji z mockupu) */
-    --bg-card: #07192C;         /* Tło kart i sekcji Hero */
-    --bg-box: #0D233A;          /* Tło wewnętrznego boksu z dystansami */
-    --border-color: #1E3A5F;    /* Subtelne obramowanie kart */
+    --bg-main: #021020;         
+    --bg-header: #162433;       
+    --bg-card: #07192C;         
+    --bg-box: #0D233A;          
+    --border-color: #1E3A5F;   
     
     --brand-navy: #031D38;
     --brand-blue: #0055B8;
@@ -18,9 +15,7 @@
     --text-secondary: #94A3B8;
 }
 
-/* ==========================================================================
-   2. DZIEDZICZENIE I BAZA TYPOGRAFII
-   ========================================================================== */
+
 body {
     background-color: var(--bg-main);
     color: var(--text-primary);
@@ -61,9 +56,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     outline-offset: 2px;
 }
 
-/* ==========================================================================
-   3. NAWIGACJA I LOGO
-   ========================================================================== */
+/* NAWIGACJA I LOGO */
 .site-header {
     background-color: var(--bg-header);
     border-bottom: 1px solid var(--border-color);
@@ -102,9 +95,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     border: 1px solid var(--border-color);
 }
 
-/* ==========================================================================
-   4. SEKCJA HERO (Zgodna z układem z mockupu)
-   ========================================================================== */
+/* 4. SEKCJA HERO */
 .hero-card {
     background: linear-gradient(135deg, var(--bg-card) 0%, #0A223D 100%);
     border: 1px solid var(--border-color);
@@ -159,7 +150,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     padding-left: 0.4rem;
 }
 
-/* PSEUDOELEMENT ::after – pionowe białe linie rozdzielające dystanse (jak w mockupie) */
+/* PSEUDOELEMENT ::after – pionowe białe linie rozdzielające dystanse */
 .distance-item:not(:last-child)::after {
     content: "";
     position: absolute;
@@ -204,9 +195,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     box-shadow: 0 6px 20px rgba(255, 79, 0, 0.35);
 }
 
-/* ==========================================================================
-   5. SEKCJA TRAS (CSS Grid + Pseudoelement ::before + Animacje :hover)
-   ========================================================================== */
+/* trasy (CSS Grid + Pseudoelement ::before + Animacje :hover) */
 .section-title {
     position: relative;
     font-size: 1.85rem;
@@ -300,86 +289,8 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     color: #FFFFFF;
 }
 
-/* ==========================================================================
-   6. SEKCJA WYNIKÓW I FORMULARZ BOOTSTRAPA
-   ========================================================================== */
-.results-card {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-color);
-    border-radius: 12px;
-    padding: 1.75rem;
-}
 
-.status-badge {
-    background-color: rgba(0, 85, 184, 0.2);
-    color: #60A5FA;
-    border: 1px solid var(--brand-blue);
-    padding: 0.35rem 0.85rem;
-    border-radius: 20px;
-    font-size: 0.85rem;
-    font-weight: 500;
-}
-
-.text-muted-custom {
-    color: var(--text-secondary);
-}
-
-.custom-table {
-    --bs-table-bg: transparent;
-    --bs-table-border-color: var(--border-color);
-    margin-bottom: 0;
-}
-
-.custom-table th {
-    color: #93C5FD;
-    font-weight: 600;
-    text-transform: uppercase;
-    font-size: 0.8rem;
-}
-
-.notify-form {
-    border-top: 1px solid var(--border-color);
-}
-
-.custom-input {
-    background-color: var(--bg-box);
-    border: 1px solid var(--border-color);
-    color: #FFFFFF;
-}
-
-.custom-input:focus {
-    background-color: var(--bg-box);
-    color: #FFFFFF;
-    border-color: var(--brand-blue);
-    box-shadow: 0 0 0 0.2rem rgba(0, 85, 184, 0.25);
-}
-
-.custom-input::placeholder {
-    color: #64748B;
-}
-
-/* Modale Bootstrapa */
-.custom-modal {
-    background-color: var(--bg-card);
-    color: var(--text-primary);
-    border: 1px solid var(--border-color);
-}
-
-.custom-modal .modal-header {
-    border-bottom-color: var(--border-color);
-}
-
-/* Stopka */
-.site-footer {
-    background-color: var(--bg-header);
-    border-top: 1px solid var(--border-color);
-    padding: 1.5rem 0;
-    font-size: 0.9rem;
-}
-
-/* ==========================================================================
-   7. RESPONSYWNOŚĆ (Media Queries + wyłączenie zbędnych elementów na mobile)
-   ========================================================================== */
+/* RESPONSYWNOŚĆ (Media Queries + wyłączenie zbędnych elementów na mobile) */
 @media (max-width: 991px) {
     .routes-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -415,8 +326,297 @@ a:focus-visible, button:focus-visible, input:focus-visible {
         width: 100%;
     }
 
-    /* Spełnienie wymagania: wyłączenie mniej istotnych kolumn tabeli na małym ekranie */
+    /* wyłączenie mniej istotnych kolumn tabeli na małym ekranie */
     .hide-mobile {
+        display: none;
+    }
+}
+
+/* PODSTRONA: PRZEWODNIK KROK PO KROKU */
+html {
+    scroll-behavior: smooth;
+}
+
+.step-pills-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.step-pill {
+    background-color: var(--bg-box);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 0.45rem 1.15rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.step-pill:hover {
+    background-color: var(--brand-blue);
+    border-color: var(--brand-blue-hover);
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.step-arrow {
+    color: var(--text-secondary);
+    font-weight: 700;
+}
+
+.timeline-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.step-card {
+    width: 100%;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.75rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+    border-color: var(--brand-blue);
+    box-shadow: 0 8px 24px rgba(0, 85, 184, 0.18);
+}
+
+.step-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.step-card-header > h2 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.step-time-badge {
+    background-color: rgba(255, 79, 0, 0.15);
+    color: #FF7A33;
+    border: 1px solid rgba(255, 79, 0, 0.4);
+    padding: 0.25rem 0.75rem;
+    border-radius: 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.step-list {
+    margin: 0;
+    padding-left: 1.25rem;
+    color: #E2E8F0;
+}
+
+.step-list > li {
+    margin-bottom: 0.6rem;
+}
+
+.step-list > li:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-down-arrow {
+    font-size: 1.75rem;
+    color: var(--brand-orange);
+    font-weight: 700;
+    margin: 0.75rem 0;
+    user-select: none;
+}
+
+/* PODSTRONA: CO SPAKOWAĆ */
+.checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.bag-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: border-color 0.3s ease;
+}
+
+.bag-card:hover {
+    border-color: var(--brand-blue);
+}
+
+.bag-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.bag-card-header > h2 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.bag-badge {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.25rem 0.7rem;
+    border-radius: 14px;
+}
+
+.bag-swim { background-color: rgba(59, 158, 255, 0.15); color: #60A5FA; border: 1px solid #3B9EFF; }
+.bag-blue { background-color: rgba(0, 85, 184, 0.25); color: #93C5FD; border: 1px solid #0055B8; }
+.bag-red  { background-color: rgba(220, 38, 38, 0.2); color: #FCA5A5; border: 1px solid #DC2626; }
+.bag-white { background-color: rgba(248, 250, 252, 0.12); color: #F8FAFC; border: 1px solid #94A3B8; }
+
+.checklist-items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.checklist-items > li {
+    margin-bottom: 0.65rem;
+}
+
+.check-label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    padding: 0.45rem 0.65rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.check-label:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.check-input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--brand-orange);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Przekreślenie tekstu po zaznaczeniu checkboxa */
+.check-input:checked + span {
+    text-decoration: line-through;
+    color: var(--text-secondary);
+}
+
+/* PODSTRONA: ZASADY I KARY */
+.rules-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.rules-main-col {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.rule-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.rule-card > h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: #FFFFFF;
+}
+
+.penalties-sidebar {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    position: sticky;
+    top: 1.5rem;
+}
+
+.penalty-item {
+    background-color: var(--bg-box);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid transparent;
+}
+
+.penalty-item:last-child {
+    margin-bottom: 0;
+}
+
+.penalty-yellow { border-left-color: #F59E0B; }
+.penalty-blue   { border-left-color: #0070F3; }
+.penalty-red    { border-left-color: #DC2626; }
+
+.penalty-title {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.45rem;
+}
+
+.penalty-title > h3 {
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+/* Ikona kartki */
+.card-flag {
+    display: inline-block;
+    width: 14px;
+    height: 20px;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.flag-yellow { background-color: #F59E0B; }
+.flag-blue   { background-color: #0070F3; }
+.flag-red    { background-color: #DC2626; }
+
+/* Responsywność dla podstron */
+@media (max-width: 991px) {
+    .rules-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .penalties-sidebar {
+        position: static;
+    }
+}
+
+@media (max-width: 767px) {
+    .checklist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Na telefonie ukrywamy strzałki między pigułkami, żeby ładnie zawijały się w wierszach */
+    .step-arrow {
         display: none;
     }
 }
