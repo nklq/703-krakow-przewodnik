@@ -289,6 +289,55 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     color: #FFFFFF;
 }
 
+/* Okna szczegółów etapów – wysoki kontrast względem strony */
+.modal-backdrop {
+    background-color: #020617;
+}
+
+.modal-backdrop.show {
+    opacity: 0.82;
+}
+
+.custom-modal {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.65);
+    overflow: hidden;
+}
+
+.custom-modal .modal-header {
+    background-color: var(--bg-box);
+    color: #FFFFFF;
+    border-bottom: 3px solid var(--brand-orange);
+    padding: 1rem 1.25rem;
+}
+
+.custom-modal .modal-title {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.custom-modal .modal-body {
+    background-color: var(--bg-card);
+    color: #CBD5E1;
+    padding: 1.25rem 1.5rem;
+}
+
+.custom-modal .modal-body strong {
+    color: #FF7A33;
+}
+
+.custom-modal .modal-body li + li {
+    margin-top: 0.55rem;
+}
+
+.custom-modal .btn-close:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 3px;
+    box-shadow: none;
+}
 
 /* RESPONSYWNOŚĆ (Media Queries + wyłączenie zbędnych elementów na mobile) */
 @media (max-width: 991px) {
